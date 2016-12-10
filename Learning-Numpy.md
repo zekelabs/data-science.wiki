@@ -1,4 +1,3 @@
-##Learning Numpy
 ###Intro to numpy
 ###Creating arrays
 ###Using arrays and scalars
