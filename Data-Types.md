@@ -7,5 +7,10 @@ Different techniques are applied to different data, thus good to know different 
 * Continues Data - Has many possibilities. Eg - Rainfall on a given day
 
 ###Categorical
-* Qualitative data
+* Qualitative data that has no inherent mathematical meaning 
+* Eg. - Gender, Race, Yes/No, Product Category
+
 ###Ordinal
+* Mixture of numerical & categorical data 
+* Categorical data that has mathematical meaning.
+* Star rating
