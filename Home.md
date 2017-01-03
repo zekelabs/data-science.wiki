@@ -1,1 +1,2 @@
-Welcome to the data-science wiki!
+* Types of Data
+* Mean, Median & Mode
