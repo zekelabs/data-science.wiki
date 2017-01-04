@@ -1,5 +1,5 @@
 ###Mean
-*Average
+* Average
 
 ###Median 
 * Sort the data & take the center one
